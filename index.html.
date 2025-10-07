@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Descubra a Abacus.AI: Sua Plataforma Completa de IA</title>
+  <meta name="description" content="Conheça a Abacus.AI para implementar IA no seu negócio: chat, conteúdo, automações e APIs de LLM em um só lugar. Explore os recursos oficiais." />
+  <style>
+    :root{--bg:#0f1220;--fg:#f5f7ff;--muted:#c0c6e0;--primary:#6ee7b7;--card:#161a2f;}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--fg);line-height:1.6}
+    .wrap{max-width:1000px;margin:0 auto;padding:28px}
+    .hero{padding:40px 0;text-align:center}
+    h1{font-size:34px;margin:0 0 12px}
+    .sub{color:var(--muted);font-size:18px;margin-bottom:22px}
+    .cta{display:inline-block;background:var(--primary);color:#0b1020;padding:14px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+    .cta.secondary{background:transparent;color:var(--fg);border:1px solid #394064;margin-left:10px}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+    .card{background:var(--card);border:1px solid #232946;border-radius:14px;padding:18px}
+    h2{font-size:24px;margin:4px 0 10px}
+    ul{margin:10px 0 0 18px}
+    .vsl{position:relative;background:#0b0f1f;border:1px dashed #2a3155;border-radius:14px;overflow:hidden;padding:8px}
+    .buttons{margin-top:16px}
+    .faq dt{font-weight:700;margin-top:12px}
+    .tiny{font-size:12px;color:#98a2c7}
+    .footer{margin:32px 0 12px;text-align:center;color:#9aa3c7;font-size:13px}
+    a.link{color:#9bd1ff}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Descubra a Abacus.AI: Sua Plataforma Completa para Implementar IA</h1>
+      <p class="sub">Explore como a Abacus.AI pode transformar seu negócio com soluções de IA para chat, conteúdo, automações e APIs de LLM, tudo em um só lugar.</p>
+      <div class="buttons">
+        <a class="cta" href="https://chatllm.abacus.ai/JLVSLcqtbN" target="_blank" rel="noopener">Conhecer a Abacus.AI</a>
+        <a class="cta secondary" href="#recursos">Ver recursos oficiais</a>
+      </div>
+      <p class="tiny">Direcionamento para a plataforma oficial e materiais de apoio.</p>
+    </section>
+
+    <!-- POR QUE ABACUS.AI -->
+    <section class="grid">
+      <div class="card">
+        <h2>Por que a Abacus.AI?</h2>
+        <ul>
+          <li>Centralize suas soluções de IA em uma única plataforma.</li>
+          <li>Acelere a implementação de IA no seu negócio.</li>
+          <li>Acesse APIs unificadas para diversos LLMs (RouteLLM APIs).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>O que você pode fazer</h2>
+        <ul>
+          <li>Criar chats internos para equipes.</li>
+          <li>Automatizar a geração e revisão de conteúdo.</li>
+          <li>Desenvolver protótipos e automações com IA.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- VSL (Instagram Reel incorporado) -->
+    <section style="margin-top:18px">
+      <div class="card">
+        <h2>Vídeo: Entenda o potencial da Abacus.AI</h2>
+
+        <div class="vsl">
+          <blockquote class="instagram-media"
+            data-instgrm-permalink="https://www.instagram.com/reel/DPW_7loja21/?igsh=aHYzbmozazRvdG1s"
+            data-instgrm-version="14"
+            style="margin: 0 auto; max-width: 720px; width: 100%; min-width: 280px; background:#fff; border-radius:12px;">
+          </blockquote>
+        </div>
+
+        <div class="buttons">
+          <a class="cta" href="https://chatllm.abacus.ai/JLVSLcqtbN" target="_blank" rel="noopener">Explorar a Plataforma</a>
+          <a class="cta secondary" href="https://abacus.ai/help/howTo/chatllm" target="_blank" rel="noopener">Guia de Início (Help Center)</a>
+          <a class="cta secondary" href="https://abacus.ai/app/route-llm-apis" target="_blank" rel="noopener">APIs e Modelos (RouteLLM)</a>
+          <a class="cta secondary" href="https://abacus.ai/help/howTo/chatllm/faqs/billing" target="_blank" rel="noopener">Dúvidas sobre Preços/Limites</a>
+        </div>
+
+        <p class="tiny" style="margin-top:10px">
+          Se o vídeo não carregar, <a class="link" href="https://www.instagram.com/reel/DPW_7loja21/?igsh=aHYzbmozazRvdG1s" target="_blank" rel="noopener">clique aqui para assistir no Instagram</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- RECURSOS OFICIAIS -->
+    <section id="recursos" style="margin-top:18px">
+      <div class="card">
+        <h2>Recursos Oficiais da Abacus.AI</h2>
+        <p>Para aprofundar seus conhecimentos e tirar dúvidas, explore os materiais oficiais:</p>
+        <ul>
+          <li><a class="link" href="https://abacus.ai/help/howTo/chatllm" target="_blank" rel="noopener"><strong>ChatLLM Help Center:</strong></a> Guias completos para começar e usar a plataforma.</li>
+          <li><a class="link" href="https://abacus.ai/app/route-llm-apis" target="_blank" rel="noopener"><strong>RouteLLM APIs:</strong></a> Detalhes sobre os modelos de LLM disponíveis e como usar as APIs unificadas.</li>
+          <li><a class="link" href="https://abacus.ai/help/howTo/chatllm/faqs/billing" target="_blank" rel="noopener"><strong>Billing FAQs:</strong></a> Respostas para suas perguntas sobre preços, créditos, uso e limites.</li>
+        </ul>
+        <p class="tiny">Estes links são a fonte mais confiável para todas as informações sobre a Abacus.AI.</p>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section style="margin-top:18px;text-align:center">
+      <a class="cta" href="https://chatllm.abacus.ai/JLVSLcqtbN" target="_blank" rel="noopener">Comece a usar a Abacus.AI hoje!</a>
+      <p class="tiny" style="margin-top:8px">Se precisar de suporte, entre em contato diretamente com a Abacus.AI.</p>
+    </section>
+
+    <p class="footer">Dúvidas gerais? Fale com o suporte da Abacus.AI: <a class="link" href="mailto:support@abacus.ai">support@abacus.ai</a></p>
+  </div>
+
+  <!-- Script de incorporação do Instagram (necessário) -->
+  <script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
